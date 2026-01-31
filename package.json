@@ -1,6 +1,6 @@
 {
   "name": "pbf-introspect",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "What is in this PBF tile? Let's find out!",
   "keywords": [
     "pbf",
