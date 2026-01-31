@@ -4,6 +4,8 @@ What is in this PBF tile? Let's find out! `pbf-introspect` is a CLI tool to insp
 
 It uses the [pbf](https://www.npmjs.com/package/pbf) and [@mapbox/vector-tile](https://www.npmjs.com/package/@mapbox/vector-tile) libraries to parse the binary data and extract feature properties, making it easier to debug tile contents and verify data distribution.
 
+Note: To keep the output sensible, `pbf-introspect` only lists individual property values if there are fewer than 20 unique values for that property.
+
 ## Running
 
 The easiest way to use `pbf-introspect` is via `npx`:
