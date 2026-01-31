@@ -1,0 +1,9 @@
+test/
+.prettierrc
+.npmignore
+.git/
+node_modules/
+package-lock.json
+.agent/
+.gemini/
+.DS_Store

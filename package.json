@@ -1,0 +1,45 @@
+{
+  "name": "pbf-introspect",
+  "version": "1.0.0",
+  "description": "What is in this PBF tile? Let's find out!",
+  "keywords": [
+    "pbf",
+    "mapbox",
+    "maplibre"
+  ],
+  "homepage": "https://github.com/AshKyd/pbf-introspect#readme",
+  "bugs": {
+    "url": "https://github.com/AshKyd/pbf-introspect/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/AshKyd/pbf-introspect.git"
+  },
+  "license": "ISC",
+  "author": "Ash Kyd",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "pbf-introspect": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "fetchify.js",
+    "introspect.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "mocha test/*.test.js"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "^2.0.4",
+    "commander": "^14.0.3",
+    "pbf": "^4.0.1"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  }
+}
